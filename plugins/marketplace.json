@@ -1,0 +1,19 @@
+{
+  "name": "dev-zcode-gateway-refresh-9c6707e5",
+  "plugins": [
+    {
+      "name": "gateway-model-refresh",
+      "source": "./gateway-model-refresh",
+      "version": "0.2.0",
+      "description": "Кнопка обновления моделей шлюза MAIN и других шлюзов ZCode по их Base URL и API-ключу. Поддерживает автообновление каталога.",
+      "displayName": "Gateway Model Refresh",
+      "displayName_i18n": {
+        "ru": "Обновление моделей шлюза"
+      },
+      "description_i18n": {
+        "ru": "Кнопка обновления моделей шлюза MAIN и других шлюзов ZCode по их Base URL и API-ключу. Поддерживает автообновление каталога."
+      },
+      "category": "developer-tools"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "gateway-model-refresh",
+  "version": "0.2.0",
+  "description": "Кнопка обновления моделей шлюза MAIN и других шлюзов ZCode по их Base URL и API-ключу. Поддерживает автообновление каталога.",
+  "mcpServers": {
+    "gateway-refresh": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${ZCODE_PLUGIN_ROOT}/dist/server.mjs"
+      ],
+      "env": {
+        "GATEWAY_REFRESH_DATA": "${ZCODE_PLUGIN_DATA}"
+      }
+    }
+  },
+  "ui": {
+    "surfaces": [
+      {
+        "id": "models",
+        "title": {
+          "en": "Gateway models",
+          "ru": "Модели шлюза"
+        },
+        "server": "gateway-refresh",
+        "resourceUri": "ui://gateway-model-refresh/panel.html",
+        "availability": "session"
+      }
+    ]
+  },
+  "skills": "./skills"
+}

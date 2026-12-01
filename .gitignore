@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+*.gateway-refresh.backup
+*.gateway-refresh.lock
+provider_config.json
+provider_config.json.*
+.zcode/
+.zcode/v2/
+plugins/gateway-model-refresh/.env
+plugins/gateway-model-refresh/data/
